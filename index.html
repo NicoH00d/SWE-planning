@@ -513,6 +513,46 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 </div></div>
 <p class="ex"><span class="es">Complemento a la presentación original.</span><span class="en">Supplement to the original presentation.</span></p>
 <p class="quote rv">El WoW no sucede, el WoW se diseña.</p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Pronóstico de liberación</span><span class="en">Release forecast</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Pronóstico: [nombre de la liberación]
+Fecha del pronóstico: [AAAA-MM-DD]
+
+| Dato | Valor |
+|---|---|
+| Trabajo pendiente | [N] puntos o ítems |
+| Velocidad histórica (últimas 6 iteraciones) | [mín] a [máx] |
+| Duración de iteración | [2] semanas |
+| Rango de iteraciones | [N/máx] a [N/mín] |
+| Fecha probable (50%) | [fecha] |
+| Fecha con 85% de confianza | [fecha] |
+
+### Supuestos
+- [El equipo se mantiene igual]
+- [El alcance no crece más de X%]
+
+### Riesgos que mueven la fecha
+- [Riesgo]: [impacto en semanas]
+
+Próxima actualización: [fecha]</pre><pre class="en">## Forecast: [release name]
+Forecast date: [YYYY-MM-DD]
+
+| Item | Value |
+|---|---|
+| Remaining work | [N] points or items |
+| Historical velocity (last 6 iterations) | [min] to [max] |
+| Iteration length | [2] weeks |
+| Iteration range | [N/max] to [N/min] |
+| Likely date (50%) | [date] |
+| Date at 85% confidence | [date] |
+
+### Assumptions
+- [The team stays the same]
+- [Scope doesn&#x27;t grow more than X%]
+
+### Risks that move the date
+- [Risk]: [impact in weeks]
+
+Next update: [date]</pre></div></details></div>
 </div></section>
 
 <!-- ============ CAP 5 ============ -->
@@ -579,6 +619,71 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <h4 style="margin-top:24px"><span class="es">Plan de comunicación</span><span class="en">Communication plan</span></h4>
 <table class="stack"><thead><tr><th><span class="es">Stakeholder</span><span class="en">Stakeholder</span></th><th><span class="es">Qué necesita saber</span><span class="en">What they need to know</span></th><th><span class="es">Frecuencia</span><span class="en">Frequency</span></th><th><span class="es">Canal</span><span class="en">Channel</span></th></tr></thead><tbody><tr><td><span class="es">Socio formador</span><span class="en">Sponsor</span></td><td><span class="es">Avance, riesgos y decisiones pendientes</span><span class="en">Progress, risks and pending decisions</span></td><td><span class="es">Cada iteración</span><span class="en">Every iteration</span></td><td><span class="es">Demo y reporte de seis preguntas</span><span class="en">Demo and six-question report</span></td></tr><tr><td><span class="es">Director del área</span><span class="en">Area director</span></td><td><span class="es">Semáforo y desviaciones importantes</span><span class="en">Traffic light and major deviations</span></td><td><span class="es">Mensual o ante un riesgo</span><span class="en">Monthly or when a risk appears</span></td><td><span class="es">Reporte A3</span><span class="en">A3 report</span></td></tr><tr><td><span class="es">Usuarios finales</span><span class="en">End users</span></td><td><span class="es">Qué cambia y cuándo</span><span class="en">What changes and when</span></td><td><span class="es">En cada liberación</span><span class="en">Every release</span></td><td><span class="es">Notas de versión</span><span class="en">Release notes</span></td></tr><tr><td><span class="es">Soporte de TI</span><span class="en">IT support</span></td><td><span class="es">Cómo operar y a quién llamar</span><span class="en">How to operate it and whom to call</span></td><td><span class="es">Antes de liberar</span><span class="en">Before releasing</span></td><td><span class="es">Manual de operación y runbook</span><span class="en">Operations manual and runbook</span></td></tr></tbody></table>
 <p class="ex"><span class="es">Complemento a la presentación original. La plantilla está en la sección Plantillas.</span><span class="en">Supplement to the original presentation. The template is in the Templates section.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Historia de usuario</span><span class="en">User story</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Historia: [título corto]
+
+**Como** [tipo de usuario]
+**quiero** [acción]
+**para** [beneficio]
+
+### Criterios de aceptación
+- **Dado** [contexto] **cuando** [acción] **entonces** [resultado]
+- **Dado** [contexto] **cuando** [acción] **entonces** [resultado]
+
+### Escenarios alternos
+- [qué pasa si falla / datos inválidos / sin conexión]
+
+### Notas
+- Prioridad: [alta / media / baja]
+- Estimación: [puntos]
+- Dependencias: [ninguna / historia X / equipo Y]</pre><pre class="en">## Story: [short title]
+
+**As a** [type of user]
+**I want** [action]
+**so that** [benefit]
+
+### Acceptance criteria
+- **Given** [context] **when** [action] **then** [result]
+- **Given** [context] **when** [action] **then** [result]
+
+### Alternate scenarios
+- [what happens if it fails / invalid data / offline]
+
+### Notes
+- Priority: [high / medium / low]
+- Estimate: [points]
+- Dependencies: [none / story X / team Y]</pre></div></details>
+<details class="tpl"><summary><span><span class="es">Plan de comunicación con stakeholders</span><span class="en">Stakeholder communication plan</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Mapa de stakeholders
+
+| Stakeholder | Poder | Interés | Estrategia | Qué espera del proyecto |
+|---|---|---|---|---|
+| [nombre / rol] | alto | alto | gestionar de cerca | [...] |
+| [nombre / rol] | alto | bajo | mantener satisfecho | [...] |
+| [nombre / rol] | bajo | alto | mantener informado | [...] |
+
+## Plan de comunicación
+
+| Stakeholder | Qué necesita saber | Frecuencia | Canal | Responsable |
+|---|---|---|---|---|
+| [...] | [avance, riesgos, decisiones] | [cada iteración] | [demo / reporte] | [persona] |
+
+## Criterios de éxito acordados
+- [Cómo sabremos que el proyecto salió bien]</pre><pre class="en">## Stakeholder map
+
+| Stakeholder | Power | Interest | Strategy | What they expect |
+|---|---|---|---|---|
+| [name / role] | high | high | manage closely | [...] |
+| [name / role] | high | low | keep satisfied | [...] |
+| [name / role] | low | high | keep informed | [...] |
+
+## Communication plan
+
+| Stakeholder | What they need to know | Frequency | Channel | Owner |
+|---|---|---|---|---|
+| [...] | [progress, risks, decisions] | [every iteration] | [demo / report] | [person] |
+
+## Agreed success criteria
+- [How we&#x27;ll know the project went well]</pre></div></details></div>
 </div></section>
 
 <!-- ============ CAP 6 ============ -->
@@ -905,6 +1010,48 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <tr><td>Evitar</td><td>Tema trivial o conviene enfriar los ánimos</td></tr>
 <tr><td>Acomodar</td><td>La relación importa más que el tema</td></tr>
 </tbody></table></div>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Registro de decisión de arquitectura (ADR)</span><span class="en">Architecture decision record (ADR)</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># ADR-[número]: [título de la decisión]
+
+- **Estado:** propuesta | aceptada | reemplazada por ADR-[n]
+- **Fecha:** [AAAA-MM-DD]
+- **Decidieron:** [personas]
+
+## Contexto
+[Qué problema hay y qué fuerzas o restricciones influyen.]
+
+## Opciones consideradas
+1. [Opción A]: pros / contras
+2. [Opción B]: pros / contras
+3. [Opción C]: pros / contras
+
+## Decisión
+[Qué se eligió y por qué.]
+
+## Consecuencias
+- Positivas: [...]
+- Negativas o riesgos: [...]
+- Qué tendríamos que revisar si cambia: [...]</pre><pre class="en"># ADR-[number]: [decision title]
+
+- **Status:** proposed | accepted | superseded by ADR-[n]
+- **Date:** [YYYY-MM-DD]
+- **Deciders:** [people]
+
+## Context
+[What the problem is and which forces or constraints apply.]
+
+## Options considered
+1. [Option A]: pros / cons
+2. [Option B]: pros / cons
+3. [Option C]: pros / cons
+
+## Decision
+[What was chosen and why.]
+
+## Consequences
+- Positive: [...]
+- Negative or risks: [...]
+- What we&#x27;d revisit if it changes: [...]</pre></div></details></div>
 </div></section>
 
 <!-- ============ CAP 9 ============ -->
@@ -1057,6 +1204,39 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 </div>
 <p class="sm" style="margin-top:20px"><b>Qué incluir:</b> nombre, visión y objetivo; salud del proyecto (las seis preguntas); issues resueltos y pendientes; impedimentos y su plan; logros; solicitudes de apoyo; estado de riesgos; hitos y siguientes actividades. <b>Cuándo:</b> dashboard siempre actualizado, reporte de seis preguntas al final de cada iteración junto con la demo y alerta inmediata cuando un riesgo se materializa. Amazon revisa cada semana las mismas métricas en el mismo orden; GitLab usa actualizaciones asíncronas por escrito.</p>
 <p class="quote rv">El enfoque debe estar en controlar los proyectos, no en controlar a las personas.</p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Registro de riesgos</span><span class="en">Risk register</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Registro de riesgos
+
+| ID | Riesgo | Probabilidad (1-5) | Impacto (1-5) | Exposición | Respuesta | Responsable | Estado |
+|---|---|---|---|---|---|---|---|
+| R1 | [Si ... entonces ...] | 3 | 4 | 12 | [evitar / mitigar / transferir / aceptar] | [persona] | abierto |
+| R2 | [...] | | | | | | |
+
+Exposición = probabilidad × impacto. Revisar en cada planeación de iteración.</pre><pre class="en">## Risk register
+
+| ID | Risk | Probability (1-5) | Impact (1-5) | Exposure | Response | Owner | Status |
+|---|---|---|---|---|---|---|---|
+| R1 | [If ... then ...] | 3 | 4 | 12 | [avoid / mitigate / transfer / accept] | [person] | open |
+| R2 | [...] | | | | | | |
+
+Exposure = probability × impact. Review at every iteration planning.</pre></div></details>
+<details class="tpl"><summary><span><span class="es">Reporte de estado</span><span class="en">Status report</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Reporte de estado: [proyecto] · iteración [n]
+Semáforo: 🟢 / 🟡 / 🔴
+
+1. **¿Qué se terminó?** [...]
+2. **¿Qué sigue?** [...]
+3. **¿Vamos en tiempo y costo?** SPI: [ ] · CPI: [ ]
+4. **¿Qué riesgos cambiaron?** [...]
+5. **¿Qué necesitamos de ustedes?** [decisiones, accesos, información]
+6. **¿Qué aprendimos?** [...]</pre><pre class="en">## Status report: [project] · iteration [n]
+Traffic light: 🟢 / 🟡 / 🔴
+
+1. **What got done?** [...]
+2. **What&#x27;s next?** [...]
+3. **Are we on time and budget?** SPI: [ ] · CPI: [ ]
+4. **Which risks changed?** [...]
+5. **What do we need from you?** [decisions, access, information]
+6. **What did we learn?** [...]</pre></div></details></div>
 </div></section>
 
 <!-- ============ CAP 11 ============ -->
@@ -1168,6 +1348,44 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <div><p>Mike Cohn propuso la pirámide; Google sugiere una proporción cercana a 70/20/10. Las pruebas de interfaz son pocas, lentas y frágiles: solo los flujos críticos.</p>
 <p class="sm"><b>CMMI (Capability Maturity Model Integration) en este capítulo:</b> Peer Reviews (PR) para encontrar defectos temprano, Verification and Validation (VV) y Causal Analysis and Resolution (CAR) para que no se repitan.</p></div></div>
 <p class="quote rv">Confía, pero verifica.</p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Definición de Listo y de Terminado</span><span class="en">Definition of Ready and Done</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Definición de Listo (DoR)
+Una historia entra a la iteración solo si:
+- [ ] Tiene valor claro para un usuario
+- [ ] Tiene criterios de aceptación verificables
+- [ ] Los escenarios alternos están identificados
+- [ ] Está estimada y cabe en una iteración
+- [ ] Sus dependencias están resueltas o acordadas
+- [ ] Hay diseño o mockup si cambia la interfaz
+
+## Definición de Terminado (DoD)
+Una historia está terminada solo si:
+- [ ] Cumple todos los criterios de aceptación
+- [ ] Tiene pruebas automáticas y pasan en el pipeline
+- [ ] Fue revisada por otra persona
+- [ ] Sin vulnerabilidades altas en dependencias
+- [ ] Entradas validadas y permisos revisados
+- [ ] Documentación y notas de versión actualizadas
+- [ ] Desplegada en el ambiente de pruebas
+- [ ] El dueño del producto la aceptó</pre><pre class="en">## Definition of Ready (DoR)
+A story enters the iteration only if:
+- [ ] It has clear value for a user
+- [ ] It has verifiable acceptance criteria
+- [ ] Alternate scenarios are identified
+- [ ] It&#x27;s estimated and fits in one iteration
+- [ ] Its dependencies are resolved or agreed
+- [ ] There&#x27;s a design or mockup if the UI changes
+
+## Definition of Done (DoD)
+A story is done only if:
+- [ ] It meets all acceptance criteria
+- [ ] It has automated tests that pass in the pipeline
+- [ ] Someone else reviewed it
+- [ ] No high vulnerabilities in dependencies
+- [ ] Inputs validated and permissions reviewed
+- [ ] Documentation and release notes updated
+- [ ] Deployed to the test environment
+- [ ] The product owner accepted it</pre></div></details></div>
 </div></section>
 
 <!-- ============ CAP 12 ============ -->
@@ -1460,6 +1678,36 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <h4 style="margin-top:24px">Nuestro proceso de mejora continua</h4>
 <ul class="sm cols"><li>Retrospectiva al final de cada iteración, rotando formato y facilitador</li><li>Máximo dos acciones, registradas como ítems de trabajo</li><li>Revisar al inicio de la siguiente si funcionaron</li><li>Cambios aceptados se reflejan en el WoW con su fecha</li><li>Una comunidad de práctica por disciplina clave</li></ul>
 <p class="quote rv">Ser eficientes por ser eficientes no tiene sentido. Todo debe tener un propósito.</p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Retrospectiva</span><span class="en">Retrospective</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Retrospectiva · iteración [n]
+
+### Qué funcionó
+- [...]
+
+### Qué no funcionó
+- [...]
+
+### Qué probaremos
+| Experimento | Cómo sabremos si funcionó | Responsable |
+|---|---|---|
+| [...] | [métrica o señal] | [...] |
+
+### Seguimiento de la retro anterior
+- [Acción]: [hecha / no hecha y por qué]</pre><pre class="en">## Retrospective · iteration [n]
+
+### What worked
+- [...]
+
+### What didn&#x27;t work
+- [...]
+
+### What we&#x27;ll try
+| Experiment | How we&#x27;ll know it worked | Owner |
+|---|---|---|
+| [...] | [metric or signal] | [...] |
+
+### Follow-up on last retro
+- [Action]: [done / not done and why]</pre></div></details></div>
 </div></section>
 
 <section id="c16" class="ch">
@@ -1481,6 +1729,40 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <figure data-a><svg viewBox="0 0 960 130" role="img" aria-label="Cuatro ambientes en secuencia: desarrollo, pruebas, preproducción y producción"><g class="pop" style="--d:0"><rect x="20" y="30" width="200" height="60" rx="12" class="fs si"/><text x="120" y="58" text-anchor="middle" class="b6 " data-en="Development">Desarrollo</text><text x="120" y="78" text-anchor="middle" class="t11 tm" data-en="each person">cada persona</text></g><path d="M222 60H258" class="si draw" pathLength="1" style="--d:1" marker-end="url(#ai)"/><g class="pop" style="--d:2"><rect x="260" y="30" width="200" height="60" rx="12" class="fh sb"/><text x="360" y="58" text-anchor="middle" class="b6 tb" data-en="Testing">Pruebas</text><text x="360" y="78" text-anchor="middle" class="t11 tb" data-en="integration and QA">integración y QA</text></g><path d="M462 60H498" class="si draw" pathLength="1" style="--d:3" marker-end="url(#ai)"/><g class="pop" style="--d:4"><rect x="500" y="30" width="200" height="60" rx="12" class="fh sb"/><text x="600" y="58" text-anchor="middle" class="b6 tb" data-en="Staging">Preproducción</text><text x="600" y="78" text-anchor="middle" class="t11 tb" data-en="faithful copy of production">copia fiel de producción</text></g><path d="M702 60H738" class="si draw" pathLength="1" style="--d:5" marker-end="url(#ai)"/><g class="pop" style="--d:6"><rect x="740" y="30" width="200" height="60" rx="12" class="fr"/><text x="840" y="58" text-anchor="middle" class="b6 tw" data-en="Production">Producción</text><text x="840" y="78" text-anchor="middle" class="t11 tw" data-en="real users">usuarios reales</text></g><text x="480" y="118" text-anchor="middle" class="t11 tm fade" data-en="The more alike the environments, the fewer surprises at release.">Mientras más se parezcan los ambientes, menos sorpresas al liberar.</text></svg></figure>
 <ul class="sm cols"><li><span class="es">Notas de versión en cada liberación: qué cambió, para quién y qué hacer si algo falla</span><span class="en">Release notes for every release: what changed, for whom and what to do if something fails</span></li><li><span class="es">Auditoría de configuración: comprobar que lo que corre es lo que se aprobó</span><span class="en">Configuration audit: check that what's running is what was approved</span></li><li><span class="es">Construir una sola vez y promover el mismo paquete por todos los ambientes</span><span class="en">Build once and promote the same package through every environment</span></li><li><span class="es">Nadie cambia producción a mano: todo pasa por el pipeline</span><span class="en">Nobody changes production by hand: everything goes through the pipeline</span></li></ul>
 <p class="quote rv"><span class="es">Si duele, hazlo más seguido.</span><span class="en">If it hurts, do it more often.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Notas de versión</span><span class="en">Release notes</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># Versión [X.Y.Z] · [AAAA-MM-DD]
+
+## Nuevo
+- [Funcionalidad] para [usuario]: [qué puede hacer ahora]
+
+## Mejorado
+- [...]
+
+## Corregido
+- [Defecto]: [síntoma que veía el usuario]
+
+## Cambios que requieren acción
+- [Qué debe hacer quien usa el sistema o la API]
+
+## Si algo falla
+- Regreso a la versión [X.Y.Z-1]: [cómo]
+- Contacto: [equipo / canal]</pre><pre class="en"># Version [X.Y.Z] · [YYYY-MM-DD]
+
+## New
+- [Feature] for [user]: [what they can do now]
+
+## Improved
+- [...]
+
+## Fixed
+- [Defect]: [symptom users saw]
+
+## Changes requiring action
+- [What system or API users must do]
+
+## If something fails
+- Roll back to version [X.Y.Z-1]: [how]
+- Contact: [team / channel]</pre></div></details></div>
 </div></section>
 
 <section id="c17" class="ch">
@@ -1503,6 +1785,107 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 </div></div>
 <p class="note rv es" style="font-size:17px">Lo que se aprende en producción regresa al backlog: cada incidente deja acciones, y el tiempo de recuperación es una de las métricas DORA del capítulo 12.</p><p class="note rv en" style="font-size:17px">What's learned in production goes back to the backlog: every incident leaves actions, and time to restore is one of the DORA metrics in chapter 12.</p>
 <p class="quote rv"><span class="es">Tú lo construyes, tú lo operas.</span><span class="en">You build it, you run it.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Runbook de operación</span><span class="en">Operations runbook</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># Runbook: [servicio]
+
+**Dueño:** [equipo] · **Guardia:** [cómo contactar]
+**SLO:** [99.9% de solicitudes exitosas en &lt; 300 ms al mes]
+
+## Dependencias
+- [Base de datos, pasarela de pago, servicio X]
+
+## Alertas y qué hacer
+### Alerta: [nombre]
+- **Qué significa:** [...]
+- **Impacto en usuarios:** [...]
+- **Pasos:**
+  1. Revisar [tablero / logs]
+  2. Si [condición], [acción: reiniciar, escalar, regresar versión]
+  3. Si no se resuelve en [15] min, escalar a [persona]
+
+## Cómo regresar a la versión anterior
+1. [...]</pre><pre class="en"># Runbook: [service]
+
+**Owner:** [team] · **On-call:** [how to reach]
+**SLO:** [99.9% of requests succeed in &lt; 300 ms per month]
+
+## Dependencies
+- [Database, payment gateway, service X]
+
+## Alerts and what to do
+### Alert: [name]
+- **What it means:** [...]
+- **User impact:** [...]
+- **Steps:**
+  1. Check [dashboard / logs]
+  2. If [condition], [action: restart, escalate, roll back]
+  3. If not resolved in [15] min, escalate to [person]
+
+## How to roll back
+1. [...]</pre></div></details>
+<details class="tpl"><summary><span><span class="es">Postmortem sin culpa</span><span class="en">Blameless postmortem</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># Postmortem: [título del incidente]
+
+- **Fecha:** [AAAA-MM-DD] · **Severidad:** SEV[1-4]
+- **Duración:** [inicio] a [fin] ([N] min)
+- **Comandante del incidente:** [persona]
+
+## Resumen
+[Qué pasó, en dos líneas.]
+
+## Impacto
+- Usuarios afectados: [...]
+- Presupuesto de error consumido: [N] min
+
+## Línea de tiempo
+| Hora | Evento |
+|---|---|
+| [hh:mm] | [Se detectó por ...] |
+| [hh:mm] | [Se mitigó con ...] |
+
+## Causas
+- [Causa raíz, con los 5 porqués]
+- [Factores que contribuyeron]
+
+## Qué salió bien / qué salió mal
+- [...]
+
+## Acciones
+| Acción | Responsable | Fecha |
+|---|---|---|
+| [...] | [...] | [...] |
+
+&gt; Buscamos fallas del sistema, no culpables.</pre><pre class="en"># Postmortem: [incident title]
+
+- **Date:** [YYYY-MM-DD] · **Severity:** SEV[1-4]
+- **Duration:** [start] to [end] ([N] min)
+- **Incident commander:** [person]
+
+## Summary
+[What happened, in two lines.]
+
+## Impact
+- Affected users: [...]
+- Error budget consumed: [N] min
+
+## Timeline
+| Time | Event |
+|---|---|
+| [hh:mm] | [Detected by ...] |
+| [hh:mm] | [Mitigated with ...] |
+
+## Causes
+- [Root cause, with the 5 whys]
+- [Contributing factors]
+
+## What went well / what went wrong
+- [...]
+
+## Actions
+| Action | Owner | Date |
+|---|---|---|
+| [...] | [...] | [...] |
+
+&gt; We look for system failures, not culprits.</pre></div></details></div>
 </div></section>
 
 <section id="c18" class="ch">
@@ -1523,6 +1906,46 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <div class="g3"><div class="card rv" style="--d:0"><h4><span class="es">Transparencia y consentimiento</span><span class="en">Transparency and consent</span></h4><p><span class="es">Antes de recabar datos, informar qué se recaba, para qué y con quién se comparte, y obtener consentimiento cuando la ley lo pida.</span><span class="en">Before collecting data, state what's collected, what for and who it's shared with, and get consent where the law requires it.</span></p></div><div class="card rv" style="--d:1"><h4><span class="es">Limitación de la finalidad</span><span class="en">Purpose limitation</span></h4><p><span class="es">Los datos se usan solo para lo que se informó. Un uso nuevo requiere un nuevo aviso o base legal.</span><span class="en">Data is used only for the stated purpose. A new use needs a new notice or legal basis.</span></p></div><div class="card rv" style="--d:2"><h4><span class="es">Minimización</span><span class="en">Minimization</span></h4><p><span class="es">Recabar solo los datos necesarios. Lo que no se guarda no se puede filtrar.</span><span class="en">Collect only the data needed. What isn't stored can't leak.</span></p></div><div class="card rv" style="--d:0"><h4><span class="es">Datos sensibles</span><span class="en">Sensitive data</span></h4><p><span class="es">Salud, origen, creencias, biometría o preferencia sexual requieren más protección y, en general, consentimiento expreso.</span><span class="en">Health, origin, beliefs, biometrics or sexual preference need more protection and, generally, express consent.</span></p></div><div class="card rv" style="--d:1"><h4><span class="es">Retención y borrado</span><span class="en">Retention and deletion</span></h4><p><span class="es">Definir cuánto tiempo se guarda cada dato y borrarlo al terminar su finalidad, también en respaldos.</span><span class="en">Define how long each piece of data is kept and delete it when its purpose ends, including in backups.</span></p></div><div class="card rv" style="--d:2"><h4><span class="es">Privacidad desde el diseño</span><span class="en">Privacy by design</span></h4><p><span class="es">Cifrado, seudonimización y acceso mínimo desde la arquitectura, no como parche.</span><span class="en">Encryption, pseudonymization and minimal access from the architecture, not as a patch.</span></p></div><div class="card rv" style="--d:0"><h4><span class="es">Transferencias</span><span class="en">Transfers</span></h4><p><span class="es">Saber en qué país y con qué proveedores viven los datos (nube, analítica, IA) y si la ley permite enviarlos ahí.</span><span class="en">Know which country and providers hold the data (cloud, analytics, AI) and whether the law allows sending it there.</span></p></div><div class="card rv" style="--d:1"><h4><span class="es">Aviso de brechas</span><span class="en">Breach notification</span></h4><p><span class="es">Muchas leyes obligan a avisar a la autoridad y a los afectados en un plazo corto. El plan de incidentes (capítulo 17) debe incluirlo.</span><span class="en">Many laws require notifying the authority and affected people within a short window. The incident plan (chapter 17) must include it.</span></p></div><div class="card rv" style="--d:2"><h4><span class="es">Responsabilidad demostrable</span><span class="en">Accountability</span></h4><p><span class="es">No basta cumplir: hay que poder demostrarlo con registros de tratamiento, evaluaciones de impacto y bitácoras.</span><span class="en">Complying isn't enough: you must be able to prove it with processing records, impact assessments and logs.</span></p></div></div>
 <p class="note rv es" style="font-size:17px">No es asesoría legal. Qué ley aplica depende de dónde están los usuarios, no solo de dónde está la empresa. Ante un proyecto con datos personales, conviene validar los avisos y procesos con el área jurídica del socio formador.</p><p class="note rv en" style="font-size:17px">This isn't legal advice. Which law applies depends on where the users are, not just where the company is. For a project with personal data, validate notices and processes with the sponsor's legal team.</p>
 <p class="quote rv"><span class="es">La seguridad no se agrega al final: se diseña desde el inicio.</span><span class="en">Security isn't added at the end: it's designed in from the start.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Modelo de amenazas (STRIDE)</span><span class="en">Threat model (STRIDE)</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># Modelo de amenazas: [sistema o funcionalidad]
+
+## Alcance
+- Diagrama de contenedores: [enlace]
+- Datos que maneja: [personales / sensibles / pagos]
+
+## Amenazas
+
+| Componente o flujo | S | T | R | I | D | E | Amenaza concreta | Mitigación | Estado |
+|---|---|---|---|---|---|---|---|---|---|
+| [API de pagos] | | x | | | | | [cambiar el monto] | [precio en servidor] | hecho |
+| [...] | | | | | | | | | |
+
+S Suplantación · T Manipulación · R Repudio · I Fuga de información · D Denegación de servicio · E Elevación de privilegios
+
+## Privacidad
+- [ ] Solo se recaban los datos necesarios
+- [ ] Hay aviso de privacidad y base legal o consentimiento
+- [ ] Está definido cuánto se guarda cada dato
+- [ ] Se pueden atender solicitudes de acceso, corrección y borrado</pre><pre class="en"># Threat model: [system or feature]
+
+## Scope
+- Container diagram: [link]
+- Data handled: [personal / sensitive / payments]
+
+## Threats
+
+| Component or flow | S | T | R | I | D | E | Concrete threat | Mitigation | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| [Payments API] | | x | | | | | [changing the amount] | [server-side price] | done |
+| [...] | | | | | | | | | |
+
+S Spoofing · T Tampering · R Repudiation · I Information disclosure · D Denial of service · E Elevation of privilege
+
+## Privacy
+- [ ] Only necessary data is collected
+- [ ] There&#x27;s a privacy notice and a legal basis or consent
+- [ ] Retention is defined for each piece of data
+- [ ] Access, correction and deletion requests can be handled</pre></div></details></div>
 </div></section>
 
 <section id="c19" class="ch">
@@ -1547,6 +1970,89 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <figure data-a><svg viewBox="0 0 960 250" role="img" aria-label="Separar revisión de aprobación: cualquiera hace el primer pase y el dueño solo aprueba lo de alto riesgo"><g class="pop"><circle cx="60" cy="50" r="16" class="fb"/><circle cx="60" cy="100" r="16" class="fb"/><circle cx="60" cy="150" r="16" class="fb"/><circle cx="60" cy="200" r="16" class="fb"/></g><text x="60" y="240" text-anchor="middle" class="t11 b6" data-en="PRs">PRs</text><path d="M90 125H200" class="si draw" pathLength="1" style="--d:1" marker-end="url(#ai)"/><g class="pop" style="--d:2"><rect x="205" y="70" width="230" height="110" rx="14" class="fh sb"/></g><text x="320" y="110" text-anchor="middle" class="b6 tb fade" data-en="First pass">Primer pase</text><text x="320" y="132" text-anchor="middle" class="t11 fade" data-en="any team member">cualquier miembro</text><text x="320" y="150" text-anchor="middle" class="t11 tm fade" data-en="+ automated review">+ revisión automática</text><path d="M437 100 C 500 60 540 50 600 50" class="fn si draw" pathLength="1" style="--d:3" marker-end="url(#ai)"/><text x="520" y="44" text-anchor="middle" class="t11 fade" data-en="low risk">bajo riesgo</text><path d="M437 150 C 500 190 540 200 600 200" class="fn sr draw" pathLength="1" style="--d:4" marker-end="url(#ar)"/><text x="520" y="224" text-anchor="middle" class="t11 tr fade" data-en="high risk">alto riesgo</text><g class="pop" style="--d:5"><rect x="605" y="20" width="240" height="60" rx="12" class="fb"/></g><text x="725" y="56" text-anchor="middle" class="b6 tw fade" data-en="Merged">Se integra</text><g class="pop" style="--d:6"><rect x="605" y="170" width="240" height="60" rx="12" class="fr"/></g><text x="725" y="198" text-anchor="middle" class="b6 tw fade" data-en="Owner approval">Aprobación del dueño</text><text x="725" y="216" text-anchor="middle" class="t11 tw fade" data-en="arrives pre-filtered and fast">llega ya filtrado y rápido</text></svg></figure>
 <div class="g3"><div class="card rv" style="--d:0"><h4><span class="es">Separar revisar de aprobar</span><span class="en">Separate reviewing from approving</span></h4><p><span class="es">Cualquiera puede revisar y comentar; el dueño solo aprueba al final y recibe el PR ya limpio. Su tiempo se usa en lo que solo él sabe.</span><span class="en">Anyone can review and comment; the owner only approves at the end and gets an already clean PR. Their time goes to what only they know.</span></p></div><div class="card rv" style="--d:1"><h4><span class="es">Dueños por área, no por repositorio</span><span class="en">Owners by area, not by repository</span></h4><p><span class="es">Asignar dueños a módulos más pequeños reparte la carga entre más personas.</span><span class="en">Assigning owners to smaller modules spreads the load across more people.</span></p></div><div class="card rv" style="--d:2"><h4><span class="es">Mínimo dos dueños por área</span><span class="en">At least two owners per area</span></h4><p><span class="es">Un dueño principal y uno de respaldo. Nunca un área con una sola persona que pueda aprobar.</span><span class="en">A main owner and a backup. Never an area with only one person who can approve.</span></p></div><div class="card rv" style="--d:0"><h4><span class="es">Revisiones sombra</span><span class="en">Shadow reviews</span></h4><p><span class="es">Alguien que aún no es dueño revisa junto con uno. Tras varias revisiones acompañadas, se le da la aprobación. Así crece la base de dueños.</span><span class="en">Someone who isn't an owner yet reviews alongside one. After several shadowed reviews, they get approval rights. That's how the owner pool grows.</span></p></div><div class="card rv" style="--d:1"><h4><span class="es">Documentar para delegar</span><span class="en">Document to delegate</span></h4><p><span class="es">Un README y los ADR de cada módulo permiten que más gente revise con criterio sin depender de la memoria del dueño.</span><span class="en">A README and ADRs for each module let more people review with judgment without depending on the owner's memory.</span></p></div><div class="card rv" style="--d:2"><h4><span class="es">Rotar la propiedad</span><span class="en">Rotate ownership</span></h4><p><span class="es">Cada cierto tiempo, alguien nuevo toma un área con el dueño anterior como respaldo. Es propiedad colectiva (capítulo 6) con orden.</span><span class="en">Every so often, someone new takes an area with the previous owner as backup. It's collective ownership (chapter 6) with structure.</span></p></div></div>
 <p class="quote rv"><span class="es">La IA acelera la escritura; la responsabilidad sigue siendo del equipo.</span><span class="en">AI speeds up writing; the responsibility stays with the team.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Plantilla de pull request</span><span class="en">Pull request template</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Qué cambia
+[Resumen en una o dos líneas. Enlace a la historia: #...]
+
+## Por qué
+[Problema que resuelve]
+
+## Cómo probarlo
+1. [...]
+
+## Riesgo
+- [ ] Bajo (documentación, pruebas, textos)
+- [ ] Medio
+- [ ] Alto (pagos, permisos, datos personales) → requiere aprobación del dueño del área
+
+## Checklist
+- [ ] Menos de ~400 líneas; si no, explico por qué no se pudo partir
+- [ ] Entiendo y puedo explicar cada línea, incluida la generada con IA
+- [ ] Pruebas agregadas y pasando
+- [ ] Sin secretos ni datos personales
+- [ ] Documentación actualizada</pre><pre class="en">## What changes
+[One or two line summary. Link to the story: #...]
+
+## Why
+[Problem it solves]
+
+## How to test it
+1. [...]
+
+## Risk
+- [ ] Low (docs, tests, copy)
+- [ ] Medium
+- [ ] High (payments, permissions, personal data) → needs the area owner&#x27;s approval
+
+## Checklist
+- [ ] Under ~400 lines; if not, I explain why it couldn&#x27;t be split
+- [ ] I understand and can explain every line, including AI-generated code
+- [ ] Tests added and passing
+- [ ] No secrets or personal data
+- [ ] Documentation updated</pre></div></details>
+<details class="tpl"><summary><span><span class="es">Política de uso de IA del equipo</span><span class="en">Team AI usage policy</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es"># Política de uso de IA: [equipo]
+
+## Herramientas aprobadas
+- [Herramienta]: [para qué sí]
+
+## Nunca compartir con la IA
+- Secretos, llaves o contraseñas
+- Datos personales de usuarios reales
+- Código o documentos marcados como confidenciales por el socio formador
+
+## Reglas
+- Quien abre el cambio es responsable de todo su contenido
+- Todo código generado pasa por la misma revisión y DoD
+- Verificar que las librerías sugeridas existen y son confiables
+- Revisar licencias de fragmentos largos
+
+## Revisión de PRs
+- Límite de tamaño: [~400] líneas
+- Primera respuesta en menos de [4] horas hábiles
+- Máximo [2] PRs propios abiertos antes de revisar los de otros
+
+Revisar esta política cada [trimestre].</pre><pre class="en"># AI usage policy: [team]
+
+## Approved tools
+- [Tool]: [what it&#x27;s allowed for]
+
+## Never share with AI
+- Secrets, keys or passwords
+- Real users&#x27; personal data
+- Code or documents marked confidential by the sponsor
+
+## Rules
+- Whoever opens the change is responsible for all of it
+- All generated code goes through the same review and DoD
+- Verify that suggested libraries exist and are trustworthy
+- Check licenses of long snippets
+
+## PR review
+- Size limit: [~400] lines
+- First response in under [4] working hours
+- At most [2] of your own PRs open before reviewing others&#x27;
+
+Review this policy every [quarter].</pre></div></details></div>
 </div></section>
 
 <section id="c20" class="ch">
@@ -1568,6 +2074,32 @@ input[type=range]{width:100%;accent-color:var(--red);height:44px}
 <ul class="sm"><li><span class="es">La mayoría de las historias las termina un solo equipo</span><span class="en">Most stories are finished by a single team</span></li><li><span class="es">Hay un incremento integrado al final de cada iteración</span><span class="en">There's an integrated increment at the end of every iteration</span></li><li><span class="es">Las dependencias se ven en el tablero antes de empezar</span><span class="en">Dependencies show up on the board before starting</span></li><li><span class="es">Los equipos consumen la plataforma sin pedir favores</span><span class="en">Teams consume the platform without asking for favors</span></li></ul>
 </div></div>
 <p class="quote rv"><span class="es">Optimiza el flujo del todo, no el de cada parte.</span><span class="en">Optimize the flow of the whole, not of each part.</span></p>
+<div class="tplch"><h4><span class="es">Plantillas de este capítulo</span><span class="en">Templates for this chapter</span></h4>
+<details class="tpl"><summary><span><span class="es">Mapa de dependencias entre equipos</span><span class="en">Cross-team dependency map</span></span><a href="#plantillas" class="tch"><span class="es">Todas las plantillas</span><span class="en">All templates</span></a></summary><div class="tbox"><button type="button" class="cpy" aria-label="Copiar plantilla"><span class="es">Copiar</span><span class="en">Copy</span></button><pre class="es">## Dependencias: [incremento o trimestre]
+
+| ID | Equipo que necesita | Equipo que entrega | Qué | Para cuándo | Contrato o interfaz | Estado |
+|---|---|---|---|---|---|---|
+| D1 | [Pedidos] | [Pagos] | [endpoint de reembolso] | [iteración 4] | [API v2] | en curso |
+| D2 | [...] | [...] | [...] | [...] | [...] | [...] |
+
+## Riesgos de integración
+- [...]
+
+## Acuerdos
+- DoD común: [enlace]
+- Coordinación: Scrum de Scrums [días y hora]</pre><pre class="en">## Dependencies: [increment or quarter]
+
+| ID | Team that needs | Team that delivers | What | By when | Contract or interface | Status |
+|---|---|---|---|---|---|---|
+| D1 | [Orders] | [Payments] | [refund endpoint] | [iteration 4] | [API v2] | in progress |
+| D2 | [...] | [...] | [...] | [...] | [...] | [...] |
+
+## Integration risks
+- [...]
+
+## Agreements
+- Shared DoD: [link]
+- Coordination: Scrum of Scrums [days and time]</pre></div></details></div>
 </div></section>
 
 <section id="plantillas" class="ch" style="border-top:1px solid var(--line);padding-top:40px"><div class="w">
@@ -2432,6 +2964,7 @@ addEventListener('scroll',onS,{passive:true});onS();
 .ix{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:12px;background:var(--soft);color:inherit;text-decoration:none;border:1px solid transparent;transition:border-color .2s,transform .2s;min-height:44px}
 .ix:hover{border-color:var(--blue);transform:translateY(-2px)}.ix b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--blue);color:#fff;font-size:14px}
 .ix.nw b{background:var(--red)}.ix strong{display:block;font-size:16px;line-height:1.25}.ix small{display:block;color:var(--mut);font-size:13.5px;line-height:1.35;margin-top:2px}
+.tplch{margin-top:40px;padding-top:20px;border-top:1px solid var(--line)}.tplch h4{margin:0 0 6px}
 .tpl{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--soft)}
 .tpl summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;font-weight:600;min-height:44px}
 .tpl .tch{font-size:13px;font-weight:400;color:var(--blue);white-space:nowrap}
